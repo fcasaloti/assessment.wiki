@@ -1,1 +1,6 @@
-Welcome to the assessment wiki!
+![](https://github.com/fcasaloti/assessment/blob/main/manual/Slide1.JPG?raw=true)
+![](https://github.com/fcasaloti/assessment/blob/main/manual/Slide1.JPG?raw=true)
+![](https://github.com/fcasaloti/assessment/blob/main/manual/Slide1.JPG?raw=true)
+![](https://github.com/fcasaloti/assessment/blob/main/manual/Slide1.JPG?raw=true)
+![](https://github.com/fcasaloti/assessment/blob/main/manual/Slide1.JPG?raw=true)
+![](https://github.com/fcasaloti/assessment/blob/main/manual/Slide1.JPG?raw=true)
